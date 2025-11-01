@@ -1,0 +1,14 @@
+{
+  "method": "Laplacianface (LPP on PCA)",
+  "N_eval": 800,
+  "d0": 128,
+  "d2": 64,
+  "norm": "meanstd",
+  "metric": "euclidean",
+  "accuracy_top1": 0.73125,
+  "h": 0.4177095301388185,
+  "affinity_file": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/lpp_affinity_W_coo.npz",
+  "confusion_csv": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_confusion_N800.csv",
+  "confusion_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_confusion_N800.png",
+  "laplacian_basis_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_basis_6.png"
+}

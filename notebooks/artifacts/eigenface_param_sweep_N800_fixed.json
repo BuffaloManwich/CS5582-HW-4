@@ -1,0 +1,190 @@
+{
+  "results_sorted": [
+    {
+      "d0": 128,
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc": 0.51125
+    },
+    {
+      "d0": 128,
+      "norm": "meanstd",
+      "metric": "cosine",
+      "acc": 0.51125
+    },
+    {
+      "d0": 64,
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc": 0.51
+    },
+    {
+      "d0": 64,
+      "norm": "meanstd",
+      "metric": "cosine",
+      "acc": 0.51
+    },
+    {
+      "d0": 256,
+      "norm": "none",
+      "metric": "cosine",
+      "acc": 0.51
+    },
+    {
+      "d0": 256,
+      "norm": "l2",
+      "metric": "euclidean",
+      "acc": 0.51
+    },
+    {
+      "d0": 256,
+      "norm": "l2",
+      "metric": "cosine",
+      "acc": 0.51
+    },
+    {
+      "d0": 256,
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc": 0.51
+    },
+    {
+      "d0": 256,
+      "norm": "meanstd",
+      "metric": "cosine",
+      "acc": 0.51
+    },
+    {
+      "d0": 128,
+      "norm": "none",
+      "metric": "cosine",
+      "acc": 0.505
+    },
+    {
+      "d0": 128,
+      "norm": "l2",
+      "metric": "euclidean",
+      "acc": 0.505
+    },
+    {
+      "d0": 128,
+      "norm": "l2",
+      "metric": "cosine",
+      "acc": 0.505
+    },
+    {
+      "d0": 64,
+      "norm": "none",
+      "metric": "cosine",
+      "acc": 0.50375
+    },
+    {
+      "d0": 64,
+      "norm": "l2",
+      "metric": "euclidean",
+      "acc": 0.50375
+    },
+    {
+      "d0": 64,
+      "norm": "l2",
+      "metric": "cosine",
+      "acc": 0.50375
+    },
+    {
+      "d0": 32,
+      "norm": "none",
+      "metric": "cosine",
+      "acc": 0.49
+    },
+    {
+      "d0": 32,
+      "norm": "l2",
+      "metric": "euclidean",
+      "acc": 0.49
+    },
+    {
+      "d0": 32,
+      "norm": "l2",
+      "metric": "cosine",
+      "acc": 0.49
+    },
+    {
+      "d0": 32,
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc": 0.49
+    },
+    {
+      "d0": 32,
+      "norm": "meanstd",
+      "metric": "cosine",
+      "acc": 0.49
+    },
+    {
+      "d0": 16,
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc": 0.48875
+    },
+    {
+      "d0": 16,
+      "norm": "meanstd",
+      "metric": "cosine",
+      "acc": 0.48875
+    },
+    {
+      "d0": 128,
+      "norm": "none",
+      "metric": "euclidean",
+      "acc": 0.4825
+    },
+    {
+      "d0": 16,
+      "norm": "none",
+      "metric": "cosine",
+      "acc": 0.47875
+    },
+    {
+      "d0": 16,
+      "norm": "l2",
+      "metric": "euclidean",
+      "acc": 0.47875
+    },
+    {
+      "d0": 16,
+      "norm": "l2",
+      "metric": "cosine",
+      "acc": 0.47875
+    },
+    {
+      "d0": 256,
+      "norm": "none",
+      "metric": "euclidean",
+      "acc": 0.47375
+    },
+    {
+      "d0": 64,
+      "norm": "none",
+      "metric": "euclidean",
+      "acc": 0.46125
+    },
+    {
+      "d0": 32,
+      "norm": "none",
+      "metric": "euclidean",
+      "acc": 0.455
+    },
+    {
+      "d0": 16,
+      "norm": "none",
+      "metric": "euclidean",
+      "acc": 0.45375
+    }
+  ],
+  "best": {
+    "d0": 128,
+    "norm": "meanstd",
+    "metric": "euclidean",
+    "acc": 0.51125
+  }
+}

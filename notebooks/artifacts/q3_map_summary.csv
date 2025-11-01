@@ -1,0 +1,4 @@
+model,mAP,norm,metric,d0,d1,d2,queries,gallery
+pca,0.4285,meanstd,euclidean,128,,,5,400
+fisher,0.9066,meanstd,euclidean,128,109,,5,400
+lpp,0.5806,meanstd,euclidean,128,,64,5,400

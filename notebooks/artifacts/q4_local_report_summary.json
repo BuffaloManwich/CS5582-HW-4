@@ -1,0 +1,51 @@
+{
+  "settings": {
+    "seed": 1337,
+    "N_eval": 800,
+    "q_count": 200,
+    "K_list": [
+      100,
+      200,
+      400
+    ],
+    "kd": 16,
+    "d0": 128,
+    "dloc_cap": 32,
+    "d1_cap": 16,
+    "norm": "meanstd",
+    "metric": "euclidean"
+  },
+  "rows": [
+    {
+      "K": 100,
+      "acc_knn16": 0.445,
+      "acc_local_pca": 0.485,
+      "acc_local_fisher": 0.63,
+      "delta_pca_minus_base": 0.03999999999999998,
+      "delta_fisher_minus_base": 0.185,
+      "mean_chordal": 4.161938629654337
+    },
+    {
+      "K": 200,
+      "acc_knn16": 0.445,
+      "acc_local_pca": 0.49,
+      "acc_local_fisher": 0.7,
+      "delta_pca_minus_base": 0.044999999999999984,
+      "delta_fisher_minus_base": 0.25499999999999995,
+      "mean_chordal": 4.048940321632092
+    },
+    {
+      "K": 400,
+      "acc_knn16": 0.445,
+      "acc_local_pca": 0.475,
+      "acc_local_fisher": 0.7,
+      "delta_pca_minus_base": 0.02999999999999997,
+      "delta_fisher_minus_base": 0.25499999999999995,
+      "mean_chordal": 3.933046772844084
+    }
+  ],
+  "plots": {
+    "accuracy_curves_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/q4_local_accuracy_curves.png",
+    "chordal_plot_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/q4_local_chordal_vs_K.png"
+  }
+}

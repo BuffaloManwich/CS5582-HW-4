@@ -1,0 +1,50 @@
+{
+  "settings": {
+    "seed": 1337,
+    "dataset_N_eval": 800,
+    "gallery_dataset_max": 400,
+    "self_gallery_n": 10,
+    "self_query_n": 5,
+    "self_id": -1,
+    "norm": "meanstd",
+    "metric": "euclidean",
+    "d0": 128,
+    "d1": 109,
+    "d2": 64
+  },
+  "results": {
+    "all": {
+      "pca": 0.2954996522791899,
+      "fisher": 0.32256936799257685,
+      "lpp": 0.22963679469830306
+    },
+    "noskew": {
+      "pca": 0.355844875946577,
+      "fisher": 0.38457511053519466,
+      "lpp": 0.2742223172763511
+    },
+    "delta": {
+      "pca": 0.06034522366738709,
+      "fisher": 0.062005742542617814,
+      "lpp": 0.04458552257804804
+    }
+  },
+  "grids": {
+    "all": {
+      "pca": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/retrieval_grid_pca_self_all.png",
+      "fisher": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/retrieval_grid_fisher_self_all.png",
+      "lpp": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/retrieval_grid_lpp_self_all.png"
+    },
+    "noskew": {
+      "pca": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/retrieval_grid_pca_self_noskew.png",
+      "fisher": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/retrieval_grid_fisher_self_noskew.png",
+      "lpp": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/retrieval_grid_lpp_self_noskew.png"
+    }
+  },
+  "flags": {
+    "flag_indices": [
+      7,
+      8
+    ]
+  }
+}

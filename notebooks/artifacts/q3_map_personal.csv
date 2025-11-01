@@ -1,0 +1,7 @@
+variant,model,mAP,norm,metric,d0,d1,d2,self_q,gallery_total
+all,pca,0.2955,meanstd,euclidean,128,,,5,410
+all,fisher,0.3226,meanstd,euclidean,128,109,,5,410
+all,lpp,0.2296,meanstd,euclidean,128,,64,5,410
+noskew,pca,0.3558,meanstd,euclidean,128,,,5,408
+noskew,fisher,0.3846,meanstd,euclidean,128,109,,5,408
+noskew,lpp,0.2742,meanstd,euclidean,128,,64,5,408

@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "method": "Fisherface (LDA on PCA + NN-LOO)",
+      "N_eval": 800,
+      "dims": {
+        "d0": 128,
+        "d1": 109,
+        "d2": null
+      },
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc_top1": 0.96,
+      "confusion_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.png",
+      "confusion_csv": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.csv",
+      "basis_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_basis_6.png"
+    },
+    {
+      "method": "Laplacianface (LPP on PCA + NN-LOO)",
+      "N_eval": 800,
+      "dims": {
+        "d0": 128,
+        "d1": null,
+        "d2": 64
+      },
+      "norm": "meanstd",
+      "metric": "euclidean",
+      "acc_top1": 0.73125,
+      "confusion_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_confusion_N800.png",
+      "confusion_csv": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_confusion_N800.csv",
+      "basis_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_basis_6.png"
+    },
+    {
+      "method": "Eigenface (PCA + NN-LOO)",
+      "N_eval": 800,
+      "dims": {
+        "d0": 64,
+        "d1": null,
+        "d2": null
+      },
+      "norm": null,
+      "metric": null,
+      "acc_top1": 0.46125,
+      "confusion_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/eigenface_confusion_N800.png",
+      "confusion_csv": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/eigenface_confusion_N800.csv",
+      "basis_png": null
+    }
+  ],
+  "best": {
+    "method": "Fisherface (LDA on PCA + NN-LOO)",
+    "N_eval": 800,
+    "dims": {
+      "d0": 128,
+      "d1": 109,
+      "d2": null
+    },
+    "norm": "meanstd",
+    "metric": "euclidean",
+    "acc_top1": 0.96,
+    "confusion_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.png",
+    "confusion_csv": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.csv",
+    "basis_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_basis_6.png"
+  },
+  "pca_context": {
+    "primary_d0": 64,
+    "cum_var_pct_table": [
+      {
+        "d0": 16,
+        "cum_var_pct": 74.9068767552518
+      },
+      {
+        "d0": 32,
+        "cum_var_pct": 82.73581657761726
+      },
+      {
+        "d0": 64,
+        "cum_var_pct": 89.2900000681469
+      }
+    ]
+  },
+  "seed": 1337
+}

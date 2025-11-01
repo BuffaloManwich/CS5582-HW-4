@@ -1,0 +1,4 @@
+method,N_eval,d0,d1,d2,norm,metric,acc_top1,confusion_png,confusion_csv,basis_png
+Fisherface (LDA on PCA + NN-LOO),800,128,109,,meanstd,euclidean,0.9600,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.png,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.csv,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_basis_6.png
+Laplacianface (LPP on PCA + NN-LOO),800,128,,64,meanstd,euclidean,0.7312,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_confusion_N800.png,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_confusion_N800.csv,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/laplacianface_basis_6.png
+Eigenface (PCA + NN-LOO),800,64,,,,,0.4612,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/eigenface_confusion_N800.png,/home/manny-buff/projects/cv-hw4/notebooks/artifacts/eigenface_confusion_N800.csv,

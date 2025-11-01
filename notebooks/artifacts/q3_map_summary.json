@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "seed": 1337,
+    "N_eval": 800,
+    "DB_max": 400,
+    "K_classes": 5,
+    "pos_min": 6,
+    "topk_show": 5,
+    "norm": "meanstd",
+    "metric": "euclidean",
+    "d0": 128,
+    "d1": 109,
+    "d2": 64
+  },
+  "queries": {
+    "count": 5,
+    "labels": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "indices": [
+      6,
+      13,
+      20,
+      27,
+      34
+    ]
+  },
+  "gallery": {
+    "count": 400,
+    "unique_labels": 58
+  },
+  "mAP": {
+    "pca": 0.4285430728505757,
+    "fisher": 0.9066412291412291,
+    "lpp": 0.5805840779778337
+  }
+}

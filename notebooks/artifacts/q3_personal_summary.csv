@@ -1,0 +1,4 @@
+model,mAP_all,mAP_noskew,delta_noskew_minus_all,norm,metric,d0,d1,d2
+pca,0.2955,0.3558,+0.0603,meanstd,euclidean,128,109,64
+fisher,0.3226,0.3846,+0.0620,meanstd,euclidean,128,109,64
+lpp,0.2296,0.2742,+0.0446,meanstd,euclidean,128,109,64

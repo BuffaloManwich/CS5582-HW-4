@@ -1,0 +1,12 @@
+{
+  "method": "Fisherface (LDA on PCA)",
+  "N_eval": 800,
+  "d0": 128,
+  "d1": 109,
+  "norm": "meanstd",
+  "metric": "euclidean",
+  "accuracy_top1": 0.96,
+  "confusion_csv": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.csv",
+  "confusion_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_confusion_N800.png",
+  "fisher_basis_png": "/home/manny-buff/projects/cv-hw4/notebooks/artifacts/fisherface_basis_6.png"
+}

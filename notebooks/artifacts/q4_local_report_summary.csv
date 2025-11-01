@@ -1,0 +1,4 @@
+K,acc_knn16,acc_local_pca,acc_local_fisher,delta_pca_minus_base,delta_fisher_minus_base,mean_chordal
+100,0.4450,0.4850,0.6300,+0.0400,+0.1850,4.1619
+200,0.4450,0.4900,0.7000,+0.0450,+0.2550,4.0489
+400,0.4450,0.4750,0.7000,+0.0300,+0.2550,3.9330
